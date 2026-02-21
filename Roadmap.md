@@ -17,9 +17,11 @@
 - [ ] Improved A.I.
 - [ ] Improved Horde Mode
 - [ ] Ship Customization
+- [ ] Power-Ups & Upgrades
 
 ### Update 3: Damnation *Final Update*
 - [ ] 4-Part Campaign
+- [ ] More Power-Ups & Upgrades
 - [ ] Survival Game Mode
 - [ ] Music
 - [ ] Save Data
