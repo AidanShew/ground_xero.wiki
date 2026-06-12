@@ -5,8 +5,6 @@
 This is mostly meant to be an extracurricular project while I'm in school, however this will act as a catalyst, a precursor for something else yet-to-come.
 Some may see a simple game, here, I see something much more from a narrative perspective.
 
-For a full roadmap, check out the Roadmap page! There I lay out my expectations for the upcoming update (Update 2: Oxygen) and also some early insights about the final update (Update 3: Damnation).
-
 ### **Not Going Anywhere**
 As I said before, I'm in school. I tend to stay focused, this project helps me do just that. In my free time in between homework, this is my go-to hobby.
 
