@@ -1,3 +1,5 @@
+## ***This page is now outdated. It will be brought up-to-date when the final project is completed!***
+
 ### **Horde Mode Ranks**
 Prove yourself in the Arena, fight waves of enemies, every 5 rounds will activate a boss battle against a Whirlpool. Good luck.
 
